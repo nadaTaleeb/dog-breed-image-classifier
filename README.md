@@ -66,8 +66,6 @@ The program follows the following pipeline:
 # Project Structure
 
 ```text
-dog-breed-image-classifier/
-│
 ├── src/
 │   ├── check_images.py
 │   ├── classifier.py
